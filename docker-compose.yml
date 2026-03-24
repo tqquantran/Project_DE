@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  db:
+    image: postgres
+    container_name: weather-db
+    environment:
+      POSTGRES_USER: nhom11
+      POSTGRES_DB: weather_db
+      POSTGRES_PASSWORD: nhom11_de
+    ports:
+      - "5432:5432"
+    restart: always
