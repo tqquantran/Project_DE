@@ -9,8 +9,7 @@ Docker (PostgreSQL)
 
 Cách chạy
 Tải về: 
-git clone https://github.com/USER_CUA_BAN/weather-data-pipeline.git
-cd weather-data-pipeline
+git clone https://github.com/tqquantran/Project_DE.git
 
 Cài đặt thư viện: pip install -r requirements.txt
 
