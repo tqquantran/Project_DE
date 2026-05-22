@@ -36,10 +36,9 @@ def save_raw_data(data, folder="Data"):
     
     print(f"Dữ liệu đã được lưu vào: {filename}")
 
-
-
-if __name__ == "__main__":
-    raw_data = fetch_weather_data()
-    
+def extract_data():
+    raw_data = fetch_weather_data()  
     if raw_data:
         save_raw_data(raw_data)
+    else:
+        print("Có lỗi xảy ra khi cào dữ liệu nên không thể lưu, hãy thử lại sau")
